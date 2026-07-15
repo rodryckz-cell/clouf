@@ -1,0 +1,241 @@
+/* Estilos generales del cuerpo */
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0; /* Corregido: El margin 0 evita desajustes del navegador */
+}
+
+/* Contenedor principal que envuelve la app de tareas */
+.app-container {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    width: 650px; /* Ancho para albergar las dos columnas cómodamente */
+    margin: 0 auto; /* Areglo: Fuerza el centrado horizontal */
+}
+
+/* Cabecera de la app (Título + Botón Cerrar Sesión) */
+.header-app {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* Título principal centrado */
+.main-title {
+    margin: 0;
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+/* Botón de Cerrar Sesión */
+.btn-logout {
+    padding: 8px 16px;
+    background-color: #374151;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.85rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-logout:hover {
+    background-color: #ef4444; /* Cambia a rojo al pasar el mouse */
+}
+
+/* Distribución en dos columnas */
+.app-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* Columna izquierda: Controles (Input y botón) */
+.controls-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra el botón horizontalmente debajo del input */
+    gap: 12px;
+}
+
+/* Estilo del cuadro de texto (Input de tareas e inputs de login) */
+input[type="text"], 
+input[type="email"], 
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background-color: #2c2c2c;
+    color: #fff;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus, 
+input[type="email"]:focus, 
+input[type="password"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+
+/* Botón Agregar Estético y Centrado */
+.btn-add {
+    width: auto; /* No ocupa todo el ancho, se adapta a su texto */
+    padding: 10px 25px; /* Espaciado interno para que se vea estilizado */
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn-add:hover {
+    background-color: #0056b3;
+}
+
+.btn-add:active {
+    transform: scale(0.98);
+}
+
+/* Columna derecha: Contenedor de la lista */
+.task-list-container {
+    flex: 1;
+}
+
+/* Título de tareas agregadas con un color celeste diferente */
+.list-title {
+    color: #38bdf8;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+/* Estilo de la lista con puntitos (bullets) */
+.task-list {
+    padding-left: 20px; /* Espacio para que se muestren las viñetas */
+    margin: 0;
+}
+
+/* Elementos de la lista (Tareas) */
+.task-list li {
+    color: #e5e7eb;
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+    list-style-type: disc; /* Asegura el puntito original */
+}
+
+/* Contenedor del texto de la tarea para separarlo del botón */
+.task-list li span {
+    margin-right: 10px;
+}
+
+/* Botón Eliminar pequeño y estético */
+.btn-delete {
+    padding: 3px 8px;
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-delete:hover {
+    background-color: #dc2626;
+}
+
+/* ==========================================
+   ESTILOS NUEVOS: INICIO DE SESIÓN / REGISTRO
+   ========================================== */
+
+/* Contenedor de la pantalla de login */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto; /* Areglo: Asegura que el contenedor de auth también se centre perfectamente */
+}
+
+/* Caja de login / registro */
+.auth-box {
+    background-color: #1e1e1e;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    width: 350px;
+    text-align: center;
+}
+
+.auth-box h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    color: #38bdf8; /* Color celeste haciendo juego */
+}
+
+/* Grupos de inputs de login */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 0.85rem;
+    color: #9ca3af;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Botón de enviar formulario de login */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Enlace para cambiar entre Login y Registro */
+.auth-switch {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #9ca3af;
+}
+
+.auth-switch a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
